@@ -4,7 +4,7 @@
   <a href="https://discord.gg/skidsolutions">
     <img src="https://img.shields.io/badge/Discord-Skid%20Solutions-18181b?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=09090b" alt="Discord" />
   </a>
-  <img src="https://img.shields.io/badge/Version-2.1.1-27272a?style=for-the-badge&labelColor=09090b" alt="Version 2.1.1" />
+  <img src="assets/version.svg" alt="Version 2.1.1" />
   <img src="https://img.shields.io/badge/Java-17-3f3f46?style=for-the-badge&logo=openjdk&logoColor=ffffff&labelColor=09090b" alt="Java 17" />
   <img src="https://img.shields.io/badge/Gradle-8.14.3-52525b?style=for-the-badge&logo=gradle&logoColor=ffffff&labelColor=09090b" alt="Gradle 8.14.3" />
 </p>
